@@ -109,7 +109,7 @@ while True:
             continue
         line = line.rstrip()
         if "unauthenticated requests" in line or "[ctranslate2]" in line: continue
-        print(line); last = (last + [line])[-15:]
+        last = (last + [line])[-15:]   # no raw log on screen (long lines run off a phone); shown at the end under "Details"
         msg = re.sub(r"^\d\d:\d\d:\d\d\s+", "", line)
         m = re.search(r"saved (\S+\.mp4)$", line)
         if m and os.path.exists(m.group(1)):
@@ -131,6 +131,11 @@ else:
     tip = ("YouTube often blocks Google's free computers. Try a <b>Twitch</b> link instead."
            if re.search(r"youtube|youtu\.be", url) else "Check the link, or try another stream.")
     set_status("⚠️ No clips this time", tip, "#c0392b")
+
+import html as _html
+display(HTML(f'<details{"" if made else " open"} style="margin-top:14px;font:13px sans-serif">'
+             f'<summary style="color:#888">Details (for help with problems)</summary>'
+             f'<pre style="white-space:pre-wrap;word-break:break-word;font-size:12px">{_html.escape(chr(10).join(last))}</pre></details>'))
 '''
 
 AGAIN = r'''#@title 🎞 Show my clips again
