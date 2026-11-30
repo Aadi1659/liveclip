@@ -31,13 +31,15 @@ It finds the moments from loudness peaks (shouting, hype, big reactions). For li
 
 ## 📱 On your phone (free, no install)
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Aadi1659/liveclip/blob/main/liveclip_colab.ipynb)
+**Easiest:** open **[aadi1659.github.io/liveclip](https://aadi1659.github.io/liveclip/)** on your phone. It walks you through the three steps (and tells you how to leave Instagram's in-app browser, where Google sign-in doesn't work).
 
-1. Tap **Open in Colab** above and sign in with any Google account.
-2. Paste a YouTube or Twitch link in the box: a **live stream** or a **finished video** (YouTube app: **Share → Copy link**). Tap the **▶ play button**. If Colab says *"This notebook was not authored by Google"*, tap **Run anyway**.
-3. Keep the tab open. Clips show up under the box with a **Download** button: **streamer's face on top, gameplay below, captions on.**
+Or open the notebook directly: [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Aadi1659/liveclip/blob/main/liveclip_colab.ipynb)
 
-**On an iPhone**, tick **save_to_google_drive** first: iPhone browsers can't save videos from the page, so clips also go to your Google Drive (My Drive → liveclip); save them from the Drive app with ⋯ → Send a copy → Save Video. **clips** sets how many you get (1-15).
+1. Sign in with any Google account and paste a **Twitch** link in the box: a **live stream** or a **finished video** (Twitch app: **Share → Copy link**). YouTube links often fail on Colab because YouTube blocks Google's free computers.
+2. Tap the **▶ button** at the top left of the box. If Colab says *"This notebook was not authored by Google"*, tap **Run anyway**.
+3. Keep the tab open and don't lock your phone. Clips show up under the box: **streamer's face on top, gameplay below, captions on.**
+
+**On an iPhone** the clips are saved to your Google Drive automatically (My Drive → liveclip), because iPhone browsers can't save videos from the page; save them from the Drive app with ⋯ → Send a copy → Save Video. **clips** sets how many you get (1-15, default 3).
 
 Live streams are clipped when the chat explodes; finished videos at their loudest moments. It finds the facecam by itself; if it picks the wrong spot, choose the corner in **facecam** (or *no facecam*). Free Colab sessions stop after a few hours or when idle. For faster captions, pick **Runtime → Change runtime type → T4 GPU** first.
 
